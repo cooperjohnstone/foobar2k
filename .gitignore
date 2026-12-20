@@ -1,0 +1,41 @@
+
+*.lnk
+__pycache__/
+scripts/temp/
+
+# --- NEVER publish: embedded browser profile (saved logins, cookies)
+foo_js_panel/webview2/
+
+# --- Caches (huge or rebuilt automatically)
+wavecache.db
+audiolens-cache/
+minibar.db
+foo_youtube/cache/
+foo_spider_monkey_panel/tmp/
+foo_spider_monkey_panel/package_data/
+
+# --- Personal library / listening data
+metadb.sqlite
+library-v2.0/
+configuration/foo_scrobble.dll.cfg
+configuration/foo_youtube.dll.cfg
+# remove the next line if you DO want playlists backed up
+playlists-v2.0/
+
+# --- Logs, crash dumps, runtime junk
+crash reports/
+logs/
+*.log
+library-error-log*.txt
+config.sqlite.bad
+nobadshutdown
+*.bak-*
+*-journal
+*.sqlite-wal
+*.sqlite-shm
+
+# --- Symlink to the NAS + local backup copies
+webview-ui/beats
+webview-ui/.beats.*/
+# --- Marker foobar creates while it is open
+/running
